@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Colección de Juegos JavaScript</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@400;600;700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="css/estilos.css">
+    </head>
+    <body>
+        <header class="encabezado">
+            <nav class="navbar">
+                <div class="nav-contenedor">
+                    <h1 class="nav-titulo"><a href="index.html">Colección de Juegos</a></h1>
+                    <ul class="nav-menu">
+                        <li class="nav-item"><a href="index.html" class="nav-link activa">Inicio</a></li>
+                        <li class="nav-item"><a href="pages/dados.html" class="nav-link">Dados</a></li>
+                        <li class="nav-item"><a href="pages/cartas.html" class="nav-link">Cartas</a></li>
+                        <li class="nav-item"><a href="pages/preguntas.html" class="nav-link">Juego de Preguntas</a></li>
+                        <li class="nav-item"><a href="pages/tabla.html" class="nav-link">Tabla de Posiciones</a></li>
+                        <li class="nav-item"><a href="pages/sobre-nosotras.html" class="nav-link">Sobre Nosotras</a></li>
+                    </ul>
+                </div>
+            </nav>
+        </header>
+        <main>
+            <section class="hero">
+                <div class="hero-contenido">
+                    <h2 class="hero-titulo">Bienvenidos a nuestra colección de juegos en JavaScript</h2>
+                    <p class="hero-descripcion">Explorá una selección de juegos interactivos desarrollados con JavaScript. Tenemos 3 juegos listos para que te diviertas y compitas por el mejor puntaje.</p>
+                </div>
+            </section>
+            <section class="juegos-seccion">
+                <div class="contenedor">
+                    <h3 class="seccion-titulo">Juegos disponibles</h3>
+                    <p class="seccion-subtitulo">Hacé clic en un juego para comenzar</p>
+                    <div class="juegos-grid">
+                        <article class="juego-card">
+                            <a href="pages/dados.html" class="juego-link">
+                                <div class="juego-imagen">
+                                    <img src="img/perro-con-dado.webp" alt="Vista previa del Juego 1" class="juego-preview">
+                                    <div class="juego-overlay"><span class="jugar-texto">Jugar</span></div>
+                                </div>
+                                <h4 class="juego-titulo">Dados</h4>
+                                <p class="juego-descripcion">Objetivo: Ser el primer jugador en alcanzar 50 puntos.</p>
+                            </a>
+                        </article>
+                        <article class="juego-card">
+                            <a href="pages/cartas.html" class="juego-link">
+                                <div class="juego-imagen">
+                                    <img src="img/gato-con-cartas.webp" alt="Vista previa del Juego 2" class="juego-preview">
+                                    <div class="juego-overlay"><span class="jugar-texto">Jugar</span></div>
+                                </div>
+                                <h4 class="juego-titulo">Cartas</h4>
+                                <p class="juego-descripcion">Poné a prueba tu lógica y rapidez.</p>
+                            </a>
+                        </article>
+                        <article class="juego-card">
+                            <a href="pages/preguntas.html" class="juego-link">
+                                <div class="juego-imagen">
+                                    <img src="img/gato-preguntas.webp" alt="Vista previa del Juego 3" class="juego-preview">
+                                    <div class="juego-overlay"><span class="jugar-texto">Jugar</span></div>
+                                </div>
+                                <h4 class="juego-titulo">Juego de Preguntas</h4>
+                                <p class="juego-descripcion">Jugá a un juego de preguntas y respuestas.</p>
+                            </a>
+                        </article>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Sección Sobre Nosotras -->
+            <section class="sobre-nosotras">
+                <div class="sobre-contenido">
+                    <div class="sobre-texto">
+                        <h3>Sobre Nosotras</h3>
+                        <p>Somos Alejandra y Zoe y creamos esta página con la intención de que los alumnos y profesores de la universidad puedan divertirse con los juegos que creamos.</p>
+                        <p>Nuestro objetivo es simple: que disfruten aprendiendo y jugando.</p>
+                        <a href="pages/sobre-nosotras.html" class="btn btn-primario">Conocé más</a>
+                    </div>
+                    <div class="sobre-imagen">
+                        <img src="img/nosotras-en-forma-de-gatito.jpg" alt="Alejandra y Zoe" class="imagen-sobre">
+                    </div>
+                </div>
+            </section>
+        </main>
+        <footer class="pie">
+            <div class="contenedor">
+                <p class="pie-texto">&copy; 2025 Colección de Juegos. Todos los derechos reservados.</p>
+            </div>
+        </footer>
+    </body>
+</html>

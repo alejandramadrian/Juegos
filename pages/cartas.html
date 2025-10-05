@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Colección de Juegos JavaScript</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@400;600;700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/estilos.css">
+</head>
+<body>
+    <header class="encabezado">
+        <nav class="navbar">
+            <div class="nav-contenedor">
+                <h1 class="nav-titulo"><a href="../index.html">Colección de Juegos</a></h1>
+                <ul class="nav-menu">
+                    <li class="nav-item"><a href="../index.html" class="nav-link">Inicio</a></li>
+                    <li class="nav-item"><a href="dados.html" class="nav-link">Dados</a></li>
+                    <li class="nav-item"><a href="cartas.html" class="nav-link activa">Cartas</a></li>
+                    <li class="nav-item"><a href="preguntas.html" class="nav-link">Juego de Preguntas</a></li>
+                    <li class="nav-item"><a href="tabla.html" class="nav-link">Tabla de Posiciones</a></li>
+                    <li class="nav-item"><a href="sobre-nosotras.html" class="nav-link">Sobre Nosotras</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main class="juego-contenedor">
+        <!-- Pantalla de inicio -->
+        <section id="pantallaInicio">
+            <h2 class="juego-titulo">¡Juego de Cartas!</h2>
+            <p class="juego-objetivo">Objetivo: Ser el primer jugador en alcanzar 3 puntos</p>
+            
+            <div class="formulario-simple">
+                <h3>Configuración del Juego</h3>
+                <div class="input-grupo">
+                    <label>Nombre del Jugador:</label>
+                    <input type="text" id="jugador1" placeholder="Jugador 1" required>
+                </div>
+                <button id="iniciarJuego" class="btn btn-primario">Comenzar Juego</button>
+            </div>
+        </section>
+
+        <!-- Pantalla del juego -->
+<section id="pantallaJuego" class="cartas" style="display: none;">
+    <div class="area-juego">
+        <div id="puntos">
+            <p><span id="nombreIngresado"></span>: <span id="puntosJugador">0</span></p>
+            <p>Computadora: <span id="puntosComputadora">0</span></p>
+            <button id="reiniciarJuego" class="btn btn-primario" style="margin-top: 10px;">Reiniciar Juego</button>
+        </div>
+        <div id="mensajePar"></div>
+        <div id="mensajeParComputadora"></div>
+        <div id="mensajeFinal"></div>
+        <div id="zonaCartas">
+            <h2>Tus cartas</h2>
+            <div id="cartasJugador" class="cartas-contenedor"></div>
+
+            <h2>Cartas de la computadora</h2>
+            <div id="cartasComputadora" class="cartas-contenedor"></div>
+        </div>     
+        <h2>Descarte</h2>
+        <div id="zonaDescarte"></div>
+    </div>
+</section>
+
+        <!-- Instrucciones del juego -->
+        <section class="instrucciones">
+            <div class="instrucciones-contenido">
+                <div class="instrucciones-texto">
+                    <h3>instrucciones del Juego</h3>
+                    <ol>
+                        <li>Jugá contra la computadora. Comenzás con 2 cartas.</li>
+                        <li>Hacés clic en una carta para descartarla y tomar una nueva.</li>
+                        <li>Si tus dos cartas tienen el mismo valor, formás un par y ganás un punto.</li>
+                        <li>La computadora juega automáticamente.</li>
+                        <li>El primero en llegar a 3 puntos gana.</li>
+                        <li>Si hay empate, se juega una ronda de desempate.</li>
+                        </ol>
+                </div>
+                <div class="instrucciones-imagen">
+                    <img src="../img/gato-con-cartas.webp" alt="Gato jugando cartas" class="imagen-instrucciones">
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="pie">
+        <div class="contenedor">
+            <p class="pie-texto">&copy; 2025 Colección de Juegos. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+    <script src="../js/cartas.js"></script>
+</body>
+</html>

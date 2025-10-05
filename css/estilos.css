@@ -1,0 +1,1447 @@
+/* ========================================
+   VARIABLES CSS - PALETA DE COLORES
+   ======================================== */
+
+:root {
+    --color-texto: #2A1616;
+    --color-fondo: #F2D8D8;
+    --color-primario: #F21D2F;
+    --color-acento: #F774B6;
+    --color-verde: #4CAF50;
+    --color-oro: #FFD700;
+    --color-dado: #ffffff;
+    --color-dado-borde: #333333;
+}
+
+/* ========================================
+   RESET CSS - CONFIGURACIÓN INICIAL
+   ======================================== */
+
+* {
+    box-sizing: border-box;
+}
+
+html, body {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: var(--color-fondo);
+    color: var(--color-texto);
+    font-family: "Nunito", system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+    line-height: 1.6;
+}
+
+/* ========================================
+   TIPOGRAFÍA BASE
+   ======================================== */
+
+h1, h2, h3, h4 {
+    font-family: "Red Hat Display", Arial, sans-serif;
+    color: var(--color-primario);
+    margin: 0 0 1rem 0;
+}
+
+h1 { font-size: 2.5rem; }
+h2 { font-size: 1.8rem; }
+h3 { font-size: 1.5rem; }
+h4 { font-size: 1.3rem; }
+
+/* ========================================
+   ENCABEZADO Y NAVEGACIÓN
+   ======================================== */
+
+.encabezado {
+    background: #fff0f1;
+    border-bottom: 2px solid var(--color-primario);
+}
+
+.navbar .nav-contenedor {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0.75em 1em;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1em;
+}
+
+.nav-titulo {
+    margin: 0;
+    font-size: 1.25rem;
+    font-weight: 700;
+}
+
+.nav-titulo a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.nav-titulo a:hover {
+    color: var(--color-acento);
+}
+
+.nav-menu {
+    list-style: none;
+    display: flex;
+    gap: 0.75em;
+    margin: 0;
+    padding: 0;
+    flex-wrap: wrap;
+}
+
+.nav-link {
+    display: inline-block;
+    padding: 0.5em 0.75em;
+    border-radius: 8px;
+    color: var(--color-texto);
+    text-decoration: none;
+    font-weight: 600;
+    transition: background-color 0.2s ease, color 0.2s ease, transform 0.1s ease;
+}
+
+.nav-link:hover,
+.nav-link:focus {
+    background: var(--color-acento);
+    color: #ffffff;
+}
+
+.nav-link.activa {
+    background: var(--color-primario);
+    color: #ffffff;
+}
+
+/* ========================================
+   SECCIÓN HERO
+   ======================================== */
+
+.hero {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 2em 1em 1em;
+}
+
+.hero-titulo {
+    margin: 0 0 0.5em 0;
+    font-size: 1.6rem;
+}
+
+.hero-descripcion {
+    margin: 0;
+    font-size: 1rem;
+}
+
+/* ========================================
+   SECCIÓN DE JUEGOS
+   ======================================== */
+
+.juegos-seccion .contenedor {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 1em;
+}
+
+.seccion-titulo {
+    margin: 0 0 0.25em 0;
+    font-size: 1.25rem;
+}
+
+.seccion-subtitulo {
+    margin: 0 0 1em 0;
+    color: #6b5555;
+    font-size: 0.95rem;
+}
+
+.juegos-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1em;
+}
+
+.juego-card {
+    background: #ffffff;
+    border: 1px solid rgba(0,0,0,0.06);
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.06);
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.juego-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 18px rgba(0,0,0,0.08);
+}
+
+.juego-link {
+    display: block;
+    color: inherit;
+    text-decoration: none;
+}
+
+.juego-imagen {
+    position: relative;
+    aspect-ratio: 16 / 9;
+    background: #ffe3ea;
+}
+
+.juego-preview {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.juego-overlay {
+    position: absolute;
+    inset: 0;
+    display: grid;
+    place-items: center;
+    background: linear-gradient(0deg, rgba(242,29,47,0.35), rgba(247,116,182,0.2));
+    opacity: 0;
+    transition: opacity 0.2s ease;
+}
+
+.juego-card:hover .juego-overlay {
+    opacity: 1;
+}
+
+.jugar-texto {
+    display: inline-block;
+    background: var(--color-primario);
+    color: #fff;
+    padding: 0.4em 0.75em;
+    border-radius: 999px;
+    font-weight: 700;
+}
+
+.juego-titulo {
+    margin: 0.75em 0.75em 0 0.75em;
+    font-size: 1.5rem;
+}
+
+.juego-descripcion {
+    margin: 0.25em 0.75em 1em 0.75em;
+    color: #6b5555;
+    font-size: 0.95rem;
+}
+
+/* ========================================
+   PIE DE PÁGINA
+   ======================================== */
+
+.pie {
+    margin-top: 2em;
+    background: #fff0f1;
+    border-top: 2px solid var(--color-primario);
+}
+
+.pie .contenedor {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 1em;
+}
+
+.pie-texto {
+    margin: 0;
+    font-size: 0.95rem;
+}
+
+/* ========================================
+   SECCIÓN "SOBRE NOSOTRAS"
+   ======================================== */
+
+.sobre-nosotras {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 2rem 1rem;
+}
+
+.sobre-contenido {
+    background: #ffffff;
+    border-radius: 16px;
+    padding: 3rem 2rem;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 3rem;
+    align-items: center;
+}
+
+.sobre-texto h1 {
+    font-size: 2.5rem;
+    text-align: center;
+    margin: 0 0 1.5rem 0;
+}
+
+.sobre-texto h2 {
+    font-size: 1.5rem;
+    margin: 1.5rem 0 0.75rem 0;
+}
+
+.sobre-texto p {
+    line-height: 1.6;
+    margin-bottom: 1rem;
+    font-size: 1.1rem;
+}
+
+.sobre-texto .btn {
+    margin-top: 1rem;
+}
+
+.sobre-imagen {
+    text-align: center;
+}
+
+.imagen-sobre {
+    max-width: 100%;
+    height: auto;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+/* ========================================
+   BOTONES GLOBALES
+   ======================================== */
+
+.btn {
+    padding: 0.75rem 2rem;
+    border: none;
+    border-radius: 8px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    font-family: "Nunito", Arial, sans-serif;
+    display: inline-block;
+    text-decoration: none;
+}
+
+.btn-primario {
+    background: var(--color-primario);
+    color: #ffffff;
+}
+
+.btn-primario:hover {
+    background: #d91a2b;
+    transform: translateY(-2px);
+}
+
+.btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+    transform: none;
+}
+
+/* ========================================
+   ESTILOS COMUNES PARA JUEGOS
+   ======================================== */
+
+.juego-contenedor {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 2rem 1rem;
+}
+
+#pantallaInicio {
+    background: #ffffff;
+    border-radius: 16px;
+    padding: 3rem 2rem;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+.juego-objetivo {
+    font-size: 1.2rem;
+    margin: 0 0 2rem 0;
+    opacity: 0.8;
+}
+
+#pantallaJuego {
+    background: #ffffff;
+    border-radius: 16px;
+    padding: 2rem;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+.info-juego {
+    background: #f8f9fa;
+    border-radius: 8px;
+    padding: 1rem;
+    margin-bottom: 2rem;
+    text-align: center;
+}
+
+.info-juego h3 {
+    margin: 0 0 0.5rem 0;
+    font-size: 1.3rem;
+}
+
+.info-juego p {
+    margin: 0.25rem 0;
+    font-size: 1.1rem;
+}
+
+#pantallaResultados {
+    background: #ffffff;
+    border-radius: 16px;
+    padding: 3rem 2rem;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+.titulo-resultados {
+    font-size: 2.5rem;
+    margin: 0 0 2rem 0;
+}
+
+.resultado-final {
+    background: linear-gradient(135deg, #F774B6, #F774B6);
+    border-radius: 12px;
+    padding: 2rem;
+    margin-bottom: 2rem;
+    box-shadow: 0 4px 12px rgba(255, 159, 242, 0.3);
+}
+
+.resultado-final h3 {
+    font-size: 1.8rem;
+    margin: 0 0 0.5rem 0;
+}
+
+.resultado-final p {
+    font-size: 1.2rem;
+    margin: 0;
+}
+
+/* ========================================
+   FORMULARIOS
+   ======================================== */
+
+.formulario-simple h3 {
+    margin: 0 0 2rem 0;
+    font-size: 1.5rem;
+}
+
+.input-grupo {
+    margin-bottom: 1.5rem;
+    text-align: center;
+}
+
+.input-grupo label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: 600;
+    font-size: 1.1rem;
+}
+
+.input-grupo input,
+.formulario-simple input {
+    width: 100%;
+    max-width: 300px;
+    padding: 0.75rem 1rem;
+    border: 2px solid #e0e0e0;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-family: "Nunito", Arial, sans-serif;
+}
+
+.input-grupo input:focus,
+.formulario-simple input:focus {
+    outline: none;
+    border-color: var(--color-primario);
+}
+
+/* ========================================
+   MENSAJES
+   ======================================== */
+
+.mensaje {
+    padding: 1rem;
+    border-radius: 8px;
+    font-weight: 600;
+    text-align: center;
+    font-size: 1.1rem;
+    margin-top: 1rem;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    hyphens: auto;
+}
+
+.mensaje.correcta {
+    background: #e8f5e8;
+    color: #2e7d32;
+    border: 1px solid #c8e6c9;
+}
+
+.mensaje.incorrecta {
+    background: #ffebee;
+    color: #d32f2f;
+    border: 1px solid #ffcdd2;
+}
+
+.mensaje.tiempo-agotado {
+    background: #fff3e0;
+    color: #f57c00;
+    border: 1px solid #ffcc02;
+}
+
+/* ========================================
+   JUEGO DE PREGUNTAS
+   ======================================== */
+
+.timer-container {
+    margin-top: 1rem;
+    padding: 1rem;
+    background: #ffffff;
+    border-radius: 8px;
+    border: 2px solid #e0e0e0;
+}
+
+.timer-container p {
+    margin: 0 0 0.5rem 0;
+    font-weight: 600;
+}
+
+.timer-bar {
+    width: 100%;
+    height: 8px;
+    background: #e0e0e0;
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+.timer-progress {
+    height: 100%;
+    background: linear-gradient(90deg, #4CAF50, #2e7d32);
+    width: 100%;
+    transition: width 1s linear;
+    border-radius: 4px;
+}
+
+.timer-progress.warning {
+    background: linear-gradient(90deg, #ff9800, #f57c00);
+}
+
+.timer-progress.danger {
+    background: linear-gradient(90deg, #f44336, #d32f2f);
+}
+
+.pregunta-area {
+    text-align: center;
+}
+
+.pregunta-area h2 {
+    font-size: 1.4rem;
+    line-height: 1.4;
+    margin: 0 0 2rem 0;
+}
+
+.opciones {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    max-width: 500px;
+    margin: 0 auto 2rem auto;
+}
+
+.btn-opcion {
+    background: #ffffff;
+    border: 2px solid #e0e0e0;
+    padding: 1rem 1.5rem;
+    font-size: 1rem;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    font-family: "Nunito", Arial, sans-serif;
+    touch-action: manipulation;
+    -webkit-tap-highlight-color: transparent;
+    user-select: none;
+}
+
+.btn-opcion:hover {
+    border-color: var(--color-primario);
+    background: #fff5f5;
+    transform: translateY(-1px);
+}
+
+.btn-opcion:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+    transform: none;
+}
+
+.btn-opcion.correcta {
+    border-color: #4CAF50 !important;
+    background: #e8f5e8 !important;
+    color: #2e7d32 !important;
+}
+
+.btn-opcion.incorrecta {
+    border-color: #f44336 !important;
+    background: #ffebee !important;
+    color: #d32f2f !important;
+}
+
+/* ========================================
+   JUEGO DE CARTAS
+   ======================================== */
+
+.cartas-contenedor {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+
+.imagen-carta {
+    width: 100px;
+    height: auto;
+    margin: 5px;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.imagen-carta:hover {
+    transform: scale(1.05);
+}
+
+#mensajePar,
+#mensajeParComputadora,
+#mensajeFinal {
+    padding: 1rem;
+    border-radius: 8px;
+    text-align: center;
+    margin-top: 20px;
+    font-size: 20px;
+}
+
+#mensajePar {
+    background: #e8f5e8;
+    color: #2e7d32;
+    border: 1px solid #c8e6c9;
+}
+
+#mensajeParComputadora {
+    background: #ffebee;
+    color: #d32f2f;
+    border: 1px solid #ffcdd2;
+}
+
+#mensajeFinal {
+    background: #ffebee;
+    color: #F774B6;
+    border: 1px solid #ffcdd2;
+}
+
+/* ========================================
+   JUEGO DE DADOS
+   ======================================== */
+
+#pantallaJuego {
+    display: grid;
+    grid-template-columns: 1fr 2fr 1fr;
+    gap: 2rem;
+    margin-bottom: 2rem;
+}
+
+.info-turno {
+    background: #ffffff;
+    border-radius: 12px;
+    padding: 1.5rem;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    height: fit-content;
+}
+
+.area-juego {
+    background: #ffffff;
+    border-radius: 12px;
+    padding: 2rem;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+.dados-contenedor {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    margin: 2rem 0;
+}
+
+.dado {
+    width: 80px;
+    height: 80px;
+    background: var(--color-dado);
+    border: 3px solid var(--color-dado-borde);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    transition: transform 0.3s ease;
+}
+
+.dado.lanzando {
+    animation: lanzar 0.6s ease-in-out;
+}
+
+@keyframes lanzar {
+    0%, 100% { transform: rotate(0deg) scale(1); }
+    25% { transform: rotate(90deg) scale(1.1); }
+    50% { transform: rotate(180deg) scale(1.2); }
+    75% { transform: rotate(270deg) scale(1.1); }
+}
+
+.cara-dado {
+    font-size: 2rem;
+    font-weight: bold;
+    color: var(--color-dado-borde);
+    font-family: "Red Hat Display", Arial, sans-serif;
+}
+
+.controles {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    margin: 2rem 0;
+}
+
+.btn-lanzar {
+    background: var(--color-verde);
+    color: white;
+    font-size: 1.2rem;
+    padding: 1rem 2rem;
+}
+
+.btn-lanzar:hover {
+    background: #45a049;
+    transform: translateY(-2px);
+}
+
+.btn-plantarse {
+    background: var(--color-acento);
+    color: white;
+    font-size: 1.2rem;
+    padding: 1rem 2rem;
+}
+
+.btn-plantarse:hover {
+    background: #e55ba3;
+    transform: translateY(-2px);
+}
+
+.puntuaciones {
+    background: #ffffff;
+    border-radius: 12px;
+    padding: 1.5rem;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    height: fit-content;
+}
+
+.puntuacion-jugador {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.75rem;
+    background: #f8f9fa;
+    border-radius: 8px;
+    margin-bottom: 0.75rem;
+    border-left: 4px solid var(--color-primario);
+}
+
+.puntuacion-jugador.activo {
+    background: var(--color-acento);
+    color: white;
+    border-left-color: var(--color-primario);
+}
+
+.puntuacion-jugador span:first-child {
+    font-weight: 600;
+}
+
+.puntuacion-jugador span:last-child {
+    font-size: 1.2rem;
+    font-weight: 700;
+}
+
+.ganador {
+    background: linear-gradient(135deg, var(--color-acento), #e55ba3);
+    border-radius: 12px;
+    padding: 2rem;
+    margin-bottom: 2rem;
+    box-shadow: 0 4px 12px rgba(247, 116, 182, 0.3);
+}
+
+.ganador h3 {
+    color: white;
+    font-size: 1.8rem;
+    margin: 0 0 0.5rem 0;
+}
+
+.ganador p {
+    font-size: 2rem;
+    font-weight: 700;
+    color: white;
+    margin: 0;
+}
+
+/* ========================================
+   TABLA DE POSICIONES
+   ======================================== */
+
+.tabla-posiciones {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 2rem 1rem;
+}
+
+.tabla-contenido {
+    background: #ffffff;
+    border-radius: 16px;
+    padding: 3rem 2rem;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 3rem;
+    align-items: center;
+}
+
+.tabla-texto h1 {
+    font-size: 2.5rem;
+    margin: 0 0 1.5rem 0;
+    text-align: center;
+}
+
+.tabla-texto h3 {
+    font-size: 1.8rem;
+    margin: 0 0 1.5rem 0;
+}
+
+.tabla-texto p {
+    line-height: 1.6;
+    margin-bottom: 1rem;
+    font-size: 1.1rem;
+}
+
+.tabla-texto .btn {
+    margin-top: 1rem;
+}
+
+.tabla-imagen {
+    text-align: center;
+}
+
+.imagen-tabla {
+    max-width: 100%;
+    height: auto;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+/* ========================================
+   INSTRUCCIONES Y REGLAS
+   ======================================== */
+
+.instrucciones,
+.reglas {
+    background: #ffffff;
+    border-radius: 12px;
+    padding: 2rem;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    margin-top: 2rem;
+}
+
+.instrucciones-contenido,
+.reglas-contenido {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 2rem;
+    align-items: center;
+}
+
+.instrucciones-texto h3,
+.reglas-texto h3 {
+    margin: 0 0 1rem 0;
+    font-size: 1.3rem;
+}
+
+.instrucciones-texto ol,
+.reglas-texto ol {
+    margin: 0;
+    padding-left: 1.5rem;
+}
+
+.instrucciones-texto li,
+.reglas-texto li {
+    margin-bottom: 0.5rem;
+    line-height: 1.6;
+}
+
+.instrucciones-imagen,
+.reglas-imagen {
+    text-align: center;
+}
+
+.imagen-instrucciones,
+.imagen-reglas {
+    max-width: 100%;
+    height: auto;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+/* ========================================
+   DISEÑO RESPONSIVE
+   ======================================== */
+
+@media (min-width: 640px) {
+    .nav-titulo { font-size: 1.5rem; }
+    .hero-titulo { font-size: 2rem; }
+    .juegos-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (min-width: 960px) {
+    .juegos-grid { grid-template-columns: repeat(3, 1fr); }
+}
+
+@media (max-width: 768px) {
+    .navbar .nav-contenedor {
+        flex-direction: column;
+        gap: 1rem;
+        padding: 1rem;
+    }
+    
+    .nav-menu {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 0.5rem;
+    }
+    
+    .nav-link {
+        padding: 0.4rem 0.6rem;
+        font-size: 0.9rem;
+    }
+    
+    .hero {
+        padding: 1.5rem 1rem 1rem;
+    }
+    
+    .hero-titulo {
+        font-size: 1.5rem;
+        line-height: 1.3;
+    }
+    
+    .hero-descripcion {
+        font-size: 0.95rem;
+    }
+    
+    .juego-contenedor {
+        padding: 1.5rem 1rem;
+    }
+    
+    .juego-titulo {
+        font-size: 1.3rem;
+        line-height: 1.2;
+    }
+    
+    .juego-objetivo {
+        font-size: 1.1rem;
+    }
+    
+    .formulario-simple h3 {
+        font-size: 1.3rem;
+    }
+    
+    .btn {
+        padding: 0.875rem 1.5rem;
+        font-size: 1rem;
+        width: 100%;
+        max-width: 280px;
+    }
+    
+    #pantallaJuego {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+        padding: 1.5rem;
+    }
+    
+    .info-juego {
+        padding: 1.25rem;
+        margin-bottom: 1.5rem;
+    }
+    
+    .info-juego h3 {
+        font-size: 1.2rem;
+    }
+    
+    .info-juego p {
+        font-size: 1rem;
+    }
+    
+    .timer-container {
+        padding: 0.875rem;
+        margin-top: 0.875rem;
+    }
+    
+    .timer-container p {
+        font-size: 1rem;
+    }
+    
+    .timer-bar {
+        height: 10px;
+    }
+    
+    .pregunta-area h2 {
+        font-size: 1.3rem;
+        line-height: 1.3;
+        margin-bottom: 1.5rem;
+    }
+    
+    .opciones {
+        max-width: 100%;
+        gap: 0.875rem;
+    }
+    
+    .btn-opcion {
+        padding: 1rem 1.25rem;
+        font-size: 1rem;
+        min-height: 56px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        line-height: 1.3;
+    }
+    
+    .mensaje {
+        font-size: 1rem;
+        padding: 0.875rem;
+        line-height: 1.4;
+    }
+    
+    .titulo-resultados {
+        font-size: 2.2rem;
+        line-height: 1.2;
+    }
+    
+    .resultado-final {
+        padding: 1.5rem;
+    }
+    
+    .resultado-final h3 {
+        font-size: 1.6rem;
+    }
+    
+    .resultado-final p {
+        font-size: 1.1rem;
+    }
+    
+    .info-turno,
+    .puntuaciones {
+        padding: 1.25rem;
+    }
+    
+    .area-juego {
+        padding: 1.5rem;
+    }
+    
+    .dados-contenedor {
+        gap: 1rem;
+        margin: 1.5rem 0;
+    }
+    
+    .dado {
+        width: 60px;
+        height: 60px;
+    }
+    
+    .cara-dado {
+        font-size: 1.5rem;
+    }
+    
+    .controles {
+        flex-direction: column;
+        align-items: center;
+        gap: 0.75rem;
+    }
+    
+    .btn-lanzar,
+    .btn-plantarse {
+        width: 200px;
+        font-size: 1rem;
+        padding: 0.875rem 1.5rem;
+    }
+    
+    .imagen-carta {
+        width: 80px;
+        margin: 3px;
+    }
+    
+    .instrucciones,
+    .reglas {
+        padding: 1.5rem;
+    }
+    
+    .instrucciones-contenido,
+    .reglas-contenido {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+    }
+    
+    .instrucciones-texto h3,
+    .reglas-texto h3 {
+        font-size: 1.2rem;
+    }
+    
+    .instrucciones-texto li,
+    .reglas-texto li {
+        font-size: 0.95rem;
+    }
+    
+    .sobre-contenido {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+        padding: 2rem 1rem;
+    }
+    
+    .sobre-texto h1 {
+        font-size: 2rem;
+    }
+    
+    .sobre-texto h2 {
+        font-size: 1.3rem;
+    }
+    
+    .sobre-texto h3 {
+        font-size: 1.5rem;
+    }
+    
+    .sobre-nosotras {
+        padding: 1rem 0.5rem;
+    }
+    
+    .sobre-imagen {
+        order: -1;
+    }
+    
+    .tabla-contenido {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+        padding: 1.5rem 1rem;
+    }
+    
+    .tabla-texto h1 {
+        font-size: 1.8rem;
+        margin-bottom: 1rem;
+    }
+    
+    .tabla-posiciones {
+        padding: 1rem 0.5rem;
+    }
+    
+    .tabla-imagen {
+        text-align: center;
+    }
+    
+    .tabla-imagen img {
+        max-width: 90%;
+        height: auto;
+    }
+}
+
+@media (max-width: 480px) {
+    .navbar .nav-contenedor {
+        padding: 0.75rem;
+    }
+    
+    .nav-titulo {
+        font-size: 1.1rem;
+    }
+    
+    .nav-menu {
+        gap: 0.25rem;
+    }
+    
+    .nav-link {
+        padding: 0.35rem 0.5rem;
+        font-size: 0.85rem;
+    }
+    
+    .hero {
+        padding: 1rem 0.75rem;
+    }
+    
+    .hero-titulo {
+        font-size: 1.3rem;
+    }
+    
+    .hero-descripcion {
+        font-size: 0.9rem;
+    }
+    
+    .juegos-seccion .contenedor {
+        padding: 0.75rem;
+    }
+    
+    .seccion-titulo {
+        font-size: 1.1rem;
+    }
+    
+    .seccion-subtitulo {
+        font-size: 0.9rem;
+    }
+    
+    .juego-contenedor {
+        padding: 1rem 0.5rem;
+    }
+    
+    #pantallaInicio,
+    #pantallaJuego,
+    #pantallaResultados {
+        padding: 1.25rem 0.875rem;
+        border-radius: 12px;
+    }
+    
+    .juego-titulo {
+        font-size: 1.2rem;
+        margin-bottom: 0.875rem;
+    }
+    
+    .juego-objetivo {
+        font-size: 1rem;
+        margin-bottom: 1.5rem;
+    }
+    
+    .formulario-simple h3 {
+        font-size: 1.2rem;
+        margin-bottom: 1.25rem;
+    }
+    
+    .input-grupo {
+        margin-bottom: 1.25rem;
+    }
+    
+    .input-grupo label {
+        font-size: 1rem;
+    }
+    
+    .formulario-simple input,
+    .input-grupo input {
+        font-size: 0.95rem;
+        padding: 0.75rem 0.875rem;
+        margin-bottom: 1.25rem;
+    }
+    
+    .btn {
+        padding: 0.75rem 1.25rem;
+        font-size: 0.95rem;
+        border-radius: 6px;
+    }
+    
+    .info-juego {
+        padding: 1rem;
+        margin-bottom: 1.25rem;
+    }
+    
+    .info-juego h3 {
+        font-size: 1.1rem;
+    }
+    
+    .info-juego p {
+        font-size: 0.95rem;
+    }
+    
+    .timer-container {
+        padding: 0.75rem;
+        margin-top: 0.75rem;
+    }
+    
+    .timer-container p {
+        font-size: 0.95rem;
+    }
+    
+    .timer-bar {
+        height: 8px;
+    }
+    
+    .pregunta-area h2 {
+        font-size: 1.15rem;
+        line-height: 1.25;
+        margin-bottom: 1.25rem;
+    }
+    
+    .opciones {
+        gap: 0.75rem;
+    }
+    
+    .btn-opcion {
+        padding: 0.875rem 1rem;
+        font-size: 0.95rem;
+        min-height: 52px;
+        border-radius: 10px;
+    }
+    
+    .mensaje {
+        font-size: 0.95rem;
+        padding: 0.75rem;
+        border-radius: 6px;
+    }
+    
+    .titulo-resultados {
+        font-size: 1.9rem;
+        margin-bottom: 1.5rem;
+    }
+    
+    .resultado-final {
+        padding: 1.25rem;
+        border-radius: 10px;
+    }
+    
+    .resultado-final h3 {
+        font-size: 1.4rem;
+    }
+    
+    .resultado-final p {
+        font-size: 1rem;
+    }
+    
+    .dado {
+        width: 50px;
+        height: 50px;
+    }
+    
+    .cara-dado {
+        font-size: 1.2rem;
+    }
+    
+    .btn-lanzar,
+    .btn-plantarse {
+        width: 180px;
+        font-size: 0.95rem;
+        padding: 0.75rem 1.25rem;
+    }
+    
+    .imagen-carta {
+        width: 70px;
+        margin: 2px;
+    }
+    
+    .cartas-contenedor {
+        gap: 0.25rem;
+    }
+    
+    .instrucciones,
+    .reglas {
+        padding: 1rem;
+        border-radius: 10px;
+    }
+    
+    .instrucciones-texto h3,
+    .reglas-texto h3 {
+        font-size: 1.1rem;
+    }
+    
+    .instrucciones-texto li,
+    .reglas-texto li {
+        font-size: 0.9rem;
+        margin-bottom: 0.4rem;
+    }
+    
+    .instrucciones-imagen img,
+    .reglas-imagen img {
+        max-width: 90%;
+    }
+    
+    .sobre-contenido {
+        padding: 1.5rem 0.75rem;
+    }
+    
+    .sobre-texto h1 {
+        font-size: 1.8rem;
+    }
+    
+    .sobre-texto h2 {
+        font-size: 1.2rem;
+    }
+    
+    .sobre-texto h3 {
+        font-size: 1.3rem;
+    }
+    
+    .sobre-texto p {
+        font-size: 0.95rem;
+    }
+    
+    .pie .contenedor {
+        padding: 0.75rem;
+    }
+    
+    .pie-texto {
+        font-size: 0.85rem;
+    }
+    
+    .tabla-contenido {
+        padding: 1rem 0.75rem;
+        gap: 1rem;
+    }
+    
+    .tabla-texto h1 {
+        font-size: 1.6rem;
+        margin-bottom: 0.75rem;
+    }
+    
+    .tabla-posiciones {
+        padding: 0.75rem 0.25rem;
+    }
+    
+    .tabla-imagen img {
+        max-width: 85%;
+    }
+}
+
+@media (max-width: 360px) {
+    .juego-contenedor {
+        padding: 0.75rem 0.25rem;
+    }
+    
+    #pantallaInicio,
+    #pantallaJuego {
+        padding: 1rem 0.75rem;
+    }
+    
+    .juego-titulo {
+        font-size: 1.1rem;
+    }
+    
+    .dado {
+        width: 45px;
+        height: 45px;
+    }
+    
+    .cara-dado {
+        font-size: 1rem;
+    }
+    
+    .btn-lanzar,
+    .btn-plantarse {
+        width: 160px;
+        font-size: 0.9rem;
+    }
+    
+    .imagen-carta {
+        width: 60px;
+        margin: 1px;
+    }
+    
+    .instrucciones-texto li,
+    .reglas-texto li {
+        font-size: 0.85rem;
+    }
+    
+    .tabla-texto h1 {
+        font-size: 1.5rem;
+    }
+    
+    .tabla-imagen img {
+        max-width: 80%;
+    }
+}

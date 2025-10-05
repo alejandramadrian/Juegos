@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Colección de Juegos JavaScript</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@400;600;700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/estilos.css">
+</head>
+<body>
+    <header class="encabezado">
+        <nav class="navbar">
+            <div class="nav-contenedor">
+                <h1 class="nav-titulo"><a href="../index.html">Colección de Juegos</a></h1>
+                <ul class="nav-menu">
+                    <li class="nav-item"><a href="../index.html" class="nav-link">Inicio</a></li>
+                    <li class="nav-item"><a href="dados.html" class="nav-link">Dados</a></li>
+                    <li class="nav-item"><a href="cartas.html" class="nav-link">Cartas</a></li>
+                    <li class="nav-item"><a href="preguntas.html" class="nav-link activa">Juego de Preguntas</a></li>
+                    <li class="nav-item"><a href="tabla.html" class="nav-link">Tabla de Posiciones</a></li>
+                    <li class="nav-item"><a href="sobre-nosotras.html" class="nav-link">Sobre Nosotras</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main class="juego-contenedor">
+        <!-- Pantalla de inicio -->
+        <section id="pantallaInicio">
+            <h2 class="juego-titulo">¡Juego de Preguntas!</h2>
+            <p class="juego-objetivo">Respondé correctamente para ganar puntos.</p>
+            <div class="formulario-simple">
+                <h3>Escribí tu nombre para comenzar</h3>
+                <input type="text" id="nombreJugador" placeholder="Tu nombre aquí" required>
+                <button id="comenzarJuego" class="btn btn-primario">Comenzar Juego</button>
+            </div>
+        </section>
+
+        <!-- Pantalla del juego -->
+        <section id="pantallaJuego" style="display: none;">
+            <div class="info-juego">
+                <h3>Jugador: <span id="nombreJugadorActual"></span></h3>
+                <p>Puntos: <span id="puntosJugador">0</span></p>
+                <p>Pregunta <span id="numeroPregunta">1</span> de 8</p>
+                <div class="timer-container">
+                    <p>Tiempo restante: <span id="timer">20</span> segundos</p>
+                    <div class="timer-bar">
+                        <div id="timer-progress" class="timer-progress"></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="pregunta-area">
+                <h2 id="preguntaTexto">¿Cuál es la pregunta?</h2>
+                
+                <div class="opciones">
+                    <button class="btn-opcion" onclick="responder(0)">Opción 1</button>
+                    <button class="btn-opcion" onclick="responder(1)">Opción 2</button>
+                    <button class="btn-opcion" onclick="responder(2)">Opción 3</button>
+                </div>
+
+                <div id="mensaje" class="mensaje"></div>
+            </div>
+        </section>
+
+        <!-- Pantalla de resultados -->
+        <section id="pantallaResultados" style="display: none;">
+            <h2 class="titulo-resultados">¡Juego Terminado!</h2>
+            <div class="resultado-final">
+                <h3>Tu puntuación final: <span id="puntuacionFinal">0</span> puntos</h3>
+                <p id="mensajeFinal">¡Bien jugado!</p>
+            </div>
+            <button id="jugarNuevamente" class="btn btn-primario" style="display: none;">Jugar de Nuevo</button>
+        </section>
+
+        <!-- Sección de información -->
+        <section class="info-juego">
+            <div class="info-contenido">
+                <div class="info-texto">
+                    <h3>¿Cómo jugar?</h3>
+                    <p>Responde las 8 preguntas correctamente para ganar puntos. Si contestas en menos de 10 segundos vale 20 puntos, si contestas entre 10-20 segundos vale 10 puntos. ¡Demuestra tus conocimientos!</p>
+                </div> 
+                <div class="info-imagen">
+                    <img src="../img/gato-preguntas.webp" alt="Gato pensando en preguntas" class="imagen-info">
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="pie">
+        <div class="contenedor">
+            <p class="pie-texto">&copy; 2025 Colección de Juegos. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="../js/preguntas.js"></script>
+</body>
+</html>
